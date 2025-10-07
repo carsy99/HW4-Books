@@ -1,0 +1,6 @@
+﻿# Visual Studio 專案
+.vs/
+bin/
+obj/
+*.user
+*.suo
